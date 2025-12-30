@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Meal API Example</title>
+
+<style>
+
+body {
+
+font-family: Arial, sans-serif;
+
+background: #f4f4f4;
+
+}
+
+h2 {
+
+text-align: center;
+
+}
+
+.container {
+
+display: grid;
+
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+gap: 15px;
+
+padding: 20px;
+
+}
+
+.card {
+
+background: #fff;
+
+padding: 10px;
+
+border-radius: 8px;
+
+text-align: center;
+
+}
+
+.card img {
+
+width: 100%;
+
+border-radius: 8px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- <h2>Meals Starting With "A"</h2>
+
+<div class="container" id="mealContainer"></div> -->
+
+<script>
+
+fetch("https://www.themealdb.com/api/json/v1/1/categories.php")
+
+.then(response => response.json())
+
+.then(data => {
+
+console.log(data.categories)
+
+
+
+})
+
+.catch(error => console.log(error));
+
+</script>
+
+</body>
+
+</html>
